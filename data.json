@@ -161,42 +161,42 @@
     "title": "11 מכין",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "e5ad99bca8a11d58e5e7a11a288df37a",
     "title": "11 מסכם",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "c88a7ece65eb3b5d0ae274eea674b051",
     "title": "8 תוצאות",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "35af7a52696ae99b7ee1ba952663f36b",
     "title": "5  תוצאות",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-15T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "3e98cd61b7f824db954050a7a8d2fa70",
     "title": "2 תוצאות",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-15T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "982a996f3726928c2f099a0f50793fd3",
     "title": "7 תוצאות",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-15T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "9cbe01e829b2128642489141b24e3e83",
