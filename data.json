@@ -76,7 +76,7 @@
     "title": "תרגיל 2 - קידום חזית גל",
     "course": "יישומים באופטיקה פיסיקלית",
     "due_date": "2026-05-25T20:59:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "0cbc19d8578ec15dff66f8f405edd50e",
@@ -91,14 +91,14 @@
     "title": "8 מכין",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "cdf0adf44acbb030efd12bf420ed0ab6",
     "title": "8 מסכם",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "71476a3c27941066b76757f82eb6ac48",
@@ -119,14 +119,14 @@
     "title": "2 מכין",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "c6d834a066be8f904bb91d7c33264601",
     "title": "2 סכום",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "3db6d5487ab9130db5cd6d734f76bf76",
@@ -147,7 +147,7 @@
     "title": "3 מכין",
     "course": "מעבדה באופטיקה",
     "due_date": "2027-03-14T22:00:00+00:00",
-    "is_completed": false
+    "is_completed": true
   },
   {
     "id": "5f80a0377222baf5560ae7b984954e50",
